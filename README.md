@@ -1,16 +1,17 @@
 <img align="right" alt="Coding typing" width="380" src="https://media1.tenor.com/m/ITc1hNBSH_wAAAAd/coding-typing.gif" />
 
-### Hey there, I'm Divyadharshini S 👋
+### Hello! I'm Divyadharshini 👋🩷
 
-I'm a **B.E. Artificial Intelligence & Data Science** student at Avinashilingam Institute, Coimbatore. I enjoy building reliable backend APIs, working with data, and learning how real-world systems stay fast and fault-tolerant.
+**B.E. Artificial Intelligence & Data Science** student at Avinashilingam Institute, Coimbatore. I enjoy building reliable backend APIs, working with data, and learning how real-world systems stay fast and fault-tolerant.
 
-As a developer, I like breaking complex problems into clean, testable steps—from designing REST APIs and background queues to exploring applied ML and system design.
+As a developer, I like breaking complex problems into clean, testable steps—from designing REST APIs and background queues to exploring applied ML and system design.🩷
 
 #### Talking about Personal Stuff:
 - 🎓 Final-year **AI & Data Science** student
 - 💻 **Summer Intern at IIT Ropar** (Vicharanashala Lab) — contributed to open-source FLN & CSFAQ projects
 - ⚙️ Currently exploring **System Design**, async queues, and backend architecture
 - 🔍 Looking for **Internships & 2027 roles** in Software Engineering, Backend, or Data/AI
+- 🌐 Portfolio: **[divyadharshini-s.netlify.app](https://divyadharshini-s.netlify.app/)**
 - 📫 How to reach me: **[LinkedIn](https://linkedin.com/in/divyadharshini-s28)**
 - 💻 Where I build & push code: **[GitHub (@dd28703)](https://github.com/dd28703)**
 
@@ -64,3 +65,7 @@ As a developer, I like breaking complex problems into clean, testable steps—fr
 - **[Webhook & Event Ingestion Service](https://github.com/dd28703/webhook-event-ingestion-service)** — FastAPI, MySQL, Redis, RQ & Docker Compose service with HMAC-SHA256 verification, idempotency, rate limiting, retries, and monitoring.
 - **[AI-Powered Rate-Limited API Gateway](https://github.com/dd28703/ai-powered-rate-limited-api-gateway)** — API gateway prototype with MySQL persistence and Isolation Forest anomaly detection.
 - **[Movie Recommendation System](https://github.com/dd28703/movie-recommendation-system)** — Content-based recommendation engine built using Python, Pandas, and Scikit-learn.
+
+<a href="https://divyadharshini-s.netlify.app/">
+  <img src="https://img.shields.io/badge/Portfolio-Live_Site-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" />
+</a>
